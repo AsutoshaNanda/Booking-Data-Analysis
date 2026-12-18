@@ -41,8 +41,8 @@ To replicate this analysis on your local machine, follow these steps:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/AsutoshaNanda/booking-data-analysis.git](https://github.com/AsutoshaNanda/booking-data-analysis.git)
-    cd booking-data-analysis
+    git clone [https://github.com/AsutoshaNanda/Booking-Data-Analysis.git](https://github.com/AsutoshaNanda/Booking-Data-Analysis.git)
+    cd Booking-Data-Analysis
     ```
 
 2.  **Create a Virtual Environment** (Recommended):
